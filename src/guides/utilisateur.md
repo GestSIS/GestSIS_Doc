@@ -81,4 +81,3 @@ Voici la liste de toutes les permissions disponibles :
 - **RTA lecture** -> Accès à l'ensemble des onglets RTA, y compris l'envoi des mutations au CET
 - **RTA modification** -> Ajout/modification des contacts dans l'onglet Agriculteurs
 - **RTA config** -> Inutilisé pour le moment
-- **Admin** -> Inutilisé pour le moment
