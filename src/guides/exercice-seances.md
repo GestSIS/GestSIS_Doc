@@ -20,6 +20,12 @@ La copie reprend l'heure, le lieu, la localité, la catégorie, la durée et les
 
 Si l'option **Garder les sapeurs convoqués** est cochée, les sapeurs convoqués encore actifs sont convoqués à la copie. Seules les convocations sont reprises : ni les présences, ni les excuses, ni les travaux.
 
+## SMS planifiés et personnes retirées
+
+Une personne retirée de la liste des présences d'un exercice qui a lieu après sa sortie ne reçoit plus les SMS planifiés de cet exercice : ils sont annulés automatiquement pour elle, les autres destinataires les reçoivent toujours.
+
+Pour les autres personnes retirées, un bandeau en haut de la liste des présences signale celles qui vont encore recevoir un SMS planifié ; le bouton [!badge Annuler leurs SMS] annule ces SMS pour elles uniquement. Une personne restée dans la liste, même non convoquée, reçoit le SMS.
+
 ## Validation
 
 Le principe des 4 yeux est appliqué ainsi une fois un événement est saisi, une validation est nécessaire afin de pouvoir le facturer dans le module `Comptabilité`.
@@ -40,6 +46,8 @@ Une interface permet de faciliter le traitement des absences en fin d'année.
 En allant dans l'onglet `Absences`, il est possible de visualiser l'ensemble des absences et le bouton `Examiner les excuses non-traitées` permet de revoir les absence à la chaîne.
 
 L'avantage de cette vue est qu'elle offre toutes les informations nécessaire à son traitement, avec un résumé des convocations du sapeurs. L'absence peut ensuite être marquée `Accepté`, `Refusé`, `Amendé` (uniquement si la catégorie de l'exercice est configurée comme amendable) ou remise `A traiter`.
+
+Seules les absences des personnes convoquées, aux exercices passés et de catégorie amendable sont à revoir. Dans le résumé des convocations, un clic sur une de ces lignes l'affiche pour la traiter. Les autres lignes indiquent la raison à la place du statut : `Annulé`, `À venir`, `Non convoqué` ou `Non amendable`.
 
 !!!
 Marquer une absence `Amendé` ne fait que la signaler comme sujette à amende : l'écriture comptable correspondante doit ensuite être générée depuis le module `Comptabilité` (voir le guide [Comptabilité](comptabilite.md), section `Amendes`).

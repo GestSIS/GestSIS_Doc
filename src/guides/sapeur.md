@@ -23,7 +23,7 @@ Seuls les numéros de téléphone avec la case `RTA` cochée sont utilisés dans
 ## Mutations
 
 Les mutations permettent de gérer les déménagements ainsi que les départs du SIS. Chaque mutation est de nature [!badge Sapeur] ou [!badge Civil] : ce sont elles qui déterminent si la personne est sapeur, civil ou les deux, et si elle est active.
-Lors du clic sur le bouton [!badge Fin de service], il est possible de supprimer les exercices restants du sapeurs ainsi que de mettre fin à ses fonctions (toutes sont proposées par défaut).
+Lors du clic sur le bouton [!badge Fin de service], il est possible de supprimer les exercices restants du sapeurs, de le retirer de ses groupes ainsi que de mettre fin à ses fonctions (toutes sont proposées par défaut). Dans tous les cas, un sapeur qui devient inactif est retiré automatiquement de ses groupes d'alarme RTA (groupes avec un numéro) ; la mise à jour du RTA reste à transmettre depuis l'interface RTA.
 
 Le bouton [!badge Incorporation civile] ouvre une période civile, par exemple pour un sapeur qui reste civil après sa fin de service. Elle est indépendante des mutations sapeur : une personne peut être sapeur et civil en même temps. Un civil créé depuis le bouton `Ajouter` reçoit directement une incorporation civile à la date saisie, et la période civile se termine en lui saisissant une date de fin.
 

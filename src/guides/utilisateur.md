@@ -46,7 +46,7 @@ Voici la liste de toutes les permissions disponibles :
 - **Intervention saisie** -> Saisie des rapports d'intervention
 - **Intervention validation** -> Validation des rapports d'intervention
 - **Config pour intervention** -> Configuration des paramètres du module intervention
-- **Exercice lecture** -> Visualisation de tous les exercices et séances
+- **Exercice lecture** -> Visualisation de tous les exercices et séances, y compris les SMS envoyés pour chaque exercice
 - **Exercice modification** -> Création et saisie des exercices et séances
 - **Exercice saisie des présences** -> Saisie des présences
 - **Exercice validation** -> Validation des exercices et séances
