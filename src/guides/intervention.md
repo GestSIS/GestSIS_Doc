@@ -40,12 +40,28 @@ Finalement, lors de l'ajout d'une présence, il est également possible de préc
 
 Sous les présences, la carte **Travaux liés à l'intervention** regroupe les fiches de travail rattachées à l'intervention (rédition du matériel, administratif…). Elles doivent toutes avoir été examinées avant de valider l'intervention, et sont imputées avec elle, voir le guide [Fiche de travail](fiche-travail.md).
 
+## Véhicules engagés
+
+Dans l'onglet **Matériels et véhicules**, cocher chaque véhicule présent à l'intervention. Pour chacun, il est possible d'indiquer :
+
+- les **heures** d'engagement : le temps passé sur le lieu ;
+- les **km** parcourus, aller-retour.
+
+Ces deux valeurs sont facultatives.
+
+## Matériel engagé
+
+Le matériel engagé se saisit dans l'onglet **Matériels et véhicules**, ou depuis l'application mobile. Il se choisit parmi les types de matériel disponibles en intervention, avec :
+
+- la **quantité** : le nombre d'éléments utilisés ;
+- les **heures d'utilisation**, pour les types qui les demandent (par exemple une motopompe) : le total pour tous les éléments. Cette valeur est facultative.
+
 ## Configuration
 
 Voici l'ensemble des paramètres disponible dans la configuration
 
 - Véhicules : la colonne **Disponible en intervention** indique si le véhicule peut être engagé. Un véhicule non disponible, ou supprimé (bouton **Supprimer**), n'est plus proposé dans les interventions ; les interventions passées le conservent.
-- Matériel consommable et en prêt
+- Matériel : liste des types de matériel disponibles en intervention. Un nouveau type peut être ajouté depuis cette liste ; pour un type existant, cocher **Disponible en intervention** dans la configuration du module [Matériel](materiel.md)
 - Missions
 - Téléphones
 - Traitement (statut)

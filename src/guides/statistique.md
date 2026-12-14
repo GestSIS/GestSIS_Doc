@@ -29,6 +29,9 @@ Vue d'ensemble des statistiques disponibles par module.
 ### Présences exercices
 
 - Présences et absences de chaque sapeur aux exercices
+- Par sapeur : nombre de convocations, puis répartition des présences (**présent**, **remplacé**, **excusé**, **absent** non excusé, **non renseigné**) ; un sapeur non convoqué n'est compté que s'il est présent ou remplacé
+- Statut des absences à revoir (**à traiter**, **acceptée**, **refusée**, **amendée**) : seules comptent les absences de sapeurs convoqués, aux exercices passés et non annulés d'une catégorie amendable
+- Dans l'export, le statut d'une absence à revoir est ajouté après le motif (ex. « Maladie – Acceptée », « Absent – A traiter »)
 
 ### Intervention
 
