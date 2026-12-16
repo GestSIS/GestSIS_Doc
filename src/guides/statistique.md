@@ -1,7 +1,10 @@
 ---
+label: Statistiques
+icon: 📈
 order: 35
-icon: ":chart_with_upwards_trend:"
 ---
+
+# Statistiques
 
 Le module statistique permet de récupérer différents statistiques des données saisies dans GestSIS.
 Celles-ci sont organisées par module avec un onglet pour chaque module.

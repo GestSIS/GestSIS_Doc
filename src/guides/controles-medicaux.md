@@ -1,8 +1,10 @@
 ---
+label: Contrôles médicaux
+icon: ❤️
 order: 20
-icon: ":heart:" # pulse
-title: Contrôles médicaux
 ---
+
+# Contrôles médicaux
 
 Ce module permet d'assurer le suivi périodique des contrôles médicaux des sapeurs, selon des types configurables.
 

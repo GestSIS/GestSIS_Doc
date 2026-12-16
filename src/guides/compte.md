@@ -1,8 +1,10 @@
 ---
+label: Mon compte et connexion
+icon: 🔑
 order: 99
-icon: ":key:"
-title: Mon compte et connexion
 ---
+
+# Mon compte et connexion
 
 Cette page explique comment vous connecter à GestSIS et sécuriser votre compte : double authentification, appareils connectés et mot de passe.
 
@@ -10,19 +12,19 @@ Les réglages de votre compte se trouvent dans le menu de votre nom, en haut à 
 
 ## Se connecter
 
-Saisissez votre email et votre mot de passe, puis pressez [!button size="s" text="Se connecter"].
+Saisissez votre email et votre mot de passe, puis pressez <kbd>Se connecter</kbd>.
 
-!!! Se souvenir de moi
+::: info Se souvenir de moi
 Cochez `Se souvenir de moi sur cet appareil` sur votre ordinateur ou téléphone personnel : vous restez connecté tant que vous utilisez GestSIS au moins une fois par mois.
 
 Sur un poste partagé ou public, laissez-la décochée : vous serez déconnecté après un jour sans utilisation.
-!!!
+:::
 
 Dans tous les cas, GestSIS vous redemande de vous connecter **30 jours après votre connexion**, même si vous l'utilisez tous les jours.
 
-!!!
+::: info
 Un compte utilisé sur une tablette partagée (par exemple au local) peut rester connecté jusqu'à 90 jours. Demandez-le à l'administrateur de GestSIS.
-!!!
+:::
 
 Pour vous déconnecter, choisissez `Déconnexion` dans le menu de votre nom. Pensez-y sur un poste qui n'est pas le vôtre.
 
@@ -30,7 +32,7 @@ Pour vous déconnecter, choisissez `Déconnexion` dans le menu de votre nom. Pen
 
 Un compte est réservé aux personnes enregistrées par leur SIS comme sapeur ou civil actif. Sur la page de connexion, cliquez sur `S'enregistrer` et utilisez l'adresse email inscrite sur votre fiche : votre compte y est relié automatiquement, dans chaque SIS où cette adresse figure.
 
-Un **code de 8 caractères** vous est ensuite envoyé par email : saisissez-le pour activer votre compte. Le code est valable 30 minutes ; s'il a expiré ou si vous ne l'avez pas reçu, cliquez sur [!button size="s" text="Renvoyer le code"].
+Un **code de 8 caractères** vous est ensuite envoyé par email : saisissez-le pour activer votre compte. Le code est valable 30 minutes ; s'il a expiré ou si vous ne l'avez pas reçu, cliquez sur <kbd>Renvoyer le code</kbd>.
 
 ## Double authentification
 
@@ -45,23 +47,23 @@ Deux moyens sont possibles, et vous pouvez en activer plusieurs :
 
 Dans `Paramètres`, onglet `Double authentification` :
 
-1. Pressez [!button size="s" text="Activer"] et choisissez un moyen.
+1. Pressez <kbd>Activer</kbd> et choisissez un moyen.
 2. Confirmez votre mot de passe.
 3. **Application d'authentification** : scannez le QR code avec l'application, puis saisissez le code qu'elle affiche. **Clé de sécurité** : donnez un nom à la clé (par exemple « YubiKey bleue » ou « Téléphone »), puis suivez les instructions de votre navigateur.
 4. Notez vos **codes de secours** (voir ci-dessous).
 
-Pour ajouter un autre moyen plus tard (une deuxième clé, ou l'application en plus d'une clé), utilisez [!button size="s" text="Ajouter un second moyen d'authentification"] ou [!button size="s" text="Ajouter une clé"].
+Pour ajouter un autre moyen plus tard (une deuxième clé, ou l'application en plus d'une clé), utilisez <kbd>Ajouter un second moyen d'authentification</kbd> ou <kbd>Ajouter une clé</kbd>.
 
-!!!warning Les autres appareils sont déconnectés
+::: warning Les autres appareils sont déconnectés
 À l'activation de votre premier moyen, tous vos autres appareils sont déconnectés : reconnectez-vous sur chacun avec la double authentification.
-!!!
+:::
 
 ### Codes de secours
 
 À l'activation, GestSIS affiche une liste de **codes de secours**. Chacun permet de vous connecter **une seule fois** à la place d'un code ou d'une clé, si vous avez perdu votre téléphone ou votre clé.
 
 - Notez-les ou imprimez-les, et gardez-les dans un endroit sûr, séparé de votre téléphone. Ils ne sont plus jamais affichés ensuite.
-- S'il ne vous en reste plus beaucoup, ou si vous pensez que quelqu'un les a vus, pressez [!button size="s" text="Régénérer les codes de secours"] : les anciens ne fonctionnent plus.
+- S'il ne vous en reste plus beaucoup, ou si vous pensez que quelqu'un les a vus, pressez <kbd>Régénérer les codes de secours</kbd> : les anciens ne fonctionnent plus.
 
 ### Se connecter avec la double authentification
 
@@ -70,18 +72,18 @@ Après votre email et votre mot de passe, GestSIS vous demande votre second moye
 - `Code d'authentification` : saisissez le code affiché par votre application, ou un code de secours ;
 - `Clé de sécurité / biométrie` : suivez les instructions du navigateur. Si vous n'avez plus votre clé, cliquez sur `Je n'ai plus accès à ma clé de sécurité` pour saisir un code de secours.
 
-!!!danger Plus aucun moyen ?
+::: danger Plus aucun moyen ?
 Si vous avez perdu à la fois votre téléphone ou votre clé et vos codes de secours, vous ne pouvez plus vous connecter. Contactez le support GestSIS.
-!!!
+:::
 
 ### Changer de téléphone ou retirer une clé
 
-- **Nouveau téléphone** : avant de vous séparer de l'ancien, désactivez l'application d'authentification avec le bouton [!button size="s" text="Désactiver"] (mot de passe et code demandés), puis réactivez-la avec le nouveau téléphone. Si vous n'avez plus l'ancien téléphone, connectez-vous avec un code de secours pour le faire.
+- **Nouveau téléphone** : avant de vous séparer de l'ancien, désactivez l'application d'authentification avec le bouton <kbd>Désactiver</kbd> (mot de passe et code demandés), puis réactivez-la avec le nouveau téléphone. Si vous n'avez plus l'ancien téléphone, connectez-vous avec un code de secours pour le faire.
 - **Clé perdue ou remplacée** : supprimez-la avec l'icône corbeille dans la liste `Clés de sécurité`.
 
 ### Double authentification obligatoire
 
-GestSIS peut rendre la double authentification obligatoire. Un bandeau vous l'annonce alors en haut de l'écran, avec la date et le nombre de jours restants : pressez [!button size="s" text="Activer maintenant"] pour la configurer sans attendre.
+GestSIS peut rendre la double authentification obligatoire. Un bandeau vous l'annonce alors en haut de l'écran, avec la date et le nombre de jours restants : pressez <kbd>Activer maintenant</kbd> pour la configurer sans attendre.
 
 Après cette date, si vous ne l'avez pas encore activée, GestSIS vous demande de la configurer juste après votre mot de passe, avant de pouvoir continuer.
 
@@ -89,11 +91,11 @@ Après cette date, si vous ne l'avez pas encore activée, GestSIS vous demande d
 
 L'application mobile GestSIS (Android) demande aussi votre second moyen à la connexion : code de votre application d'authentification, code de secours, ou clé de sécurité / biométrie.
 
-!!!warning Clé de sécurité sur mobile
+::: warning Clé de sécurité sur mobile
 La clé doit être disponible **sur le téléphone ou la tablette** : une passkey enregistrée dans le Gestionnaire de mots de passe Google (par exemple créée depuis Chrome sur ce téléphone), ou une clé physique compatible NFC. Une clé créée sur un ordinateur avec Windows Hello ou Touch ID reste sur cet ordinateur et ne fonctionne pas dans l'application mobile.
 
 Si vous utilisez l'application mobile, activez aussi l'application d'authentification : elle fonctionne sur tous les appareils.
-!!!
+:::
 
 La configuration, elle, se fait uniquement dans l'application web : si la double authentification est obligatoire et pas encore configurée, l'application mobile vous invite à le faire sur le web, puis à vous reconnecter.
 
@@ -121,4 +123,4 @@ La réinitialisation déconnecte tous vos appareils et révoque vos jetons d'API
 
 L'onglet `Jetons d'API` permet de créer des jetons pour accéder aux données de GestSIS depuis un script ou une autre application, sans votre mot de passe. Ils servent aux intégrations, pas à se connecter à GestSIS.
 
-La création d'un jeton exige que la double authentification soit activée sur votre compte. Voir la [documentation développeur](../apis/auth.md) pour leur utilisation.
+La création d'un jeton exige que la double authentification soit activée sur votre compte. Voir la [documentation développeur](/apis/auth/) pour leur utilisation.

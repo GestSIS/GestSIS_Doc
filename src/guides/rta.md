@@ -1,7 +1,10 @@
 ---
+label: RTA
+icon: 🚨
 order: 0
-icon: ":rotating_light:"
 ---
+
+# RTA
 
 Ce module a pour but de faciliter le transfert des données permettant l'engagement des sapeurs avec le CET (central d'engagement et de télécommunications).
 
@@ -17,10 +20,10 @@ Il est également possible de faire une mutation partielle en sélectionnant seu
 Par défaut, toutes les lignes sont sélectionnées via leur case à cocher qui se trouve dans la première colonne.
 Pour ne pas communiquer les changements d'un sapeur, il suffit de le décocher et ses informations ne seront pas transmises.
 
-!!!
-Un sapeur appartenant à un groupe RTA mais sans aucun numéro de téléphone n'est pas alarmable et ne peut pas être transmis : il apparaît dans un avertissement en haut de la page et doit d'abord recevoir un numéro (voir le guide [Sapeur](sapeur.md)).
+::: info
+Un sapeur appartenant à un groupe RTA mais sans aucun numéro de téléphone n'est pas alarmable et ne peut pas être transmis : il apparaît dans un avertissement en haut de la page et doit d'abord recevoir un numéro (voir le guide [Sapeur](/guides/sapeur/)).
 S'il figure encore dans la base RTA, il est affiché en rouge avec la mention `Sans numéro` et sera supprimé de la base RTA lors du transfert.
-!!!
+:::
 
 L'intégration se fait via [GestionRTA-Jura](https://gestionrta-jura.ch). Les droits d'effectuer des mutations RTA se configurent dans `Configuration` > `Droits et rôles`.
 

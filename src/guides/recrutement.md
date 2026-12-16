@@ -1,22 +1,24 @@
 ---
+label: Recrutement (auto-inscription)
+icon: 📋
 order: 96
-icon: ":clipboard:"
-title: Recrutement (auto-inscription)
 ---
+
+# Recrutement (auto-inscription)
 
 Les futures recrues peuvent saisir elles-mêmes leurs informations personnelles via un formulaire
 public, sans qu'un responsable du SIS ressaisisse ces données.
 
 ## Générer le lien d'inscription
 
-Depuis la page `Sapeurs`, cliquez sur le bouton [!button size="s" text="Lien d'inscription recrues"].
+Depuis la page `Sapeurs`, cliquez sur le bouton <kbd>Lien d'inscription recrues</kbd>.
 Une fenêtre s'ouvre pour choisir la date et l'heure de fin de validité (par défaut dans 24h, au
 maximum dans 7 jours), puis affiche un lien et un QR code à partager.
 
-!!!
+::: info
 Projetez le QR code lors d'une séance d'information : les candidats le scannent avec leur téléphone
 et remplissent directement le formulaire sur leur propre téléphone.
-!!!
+:::
 
 ## Remplir le formulaire (côté recrue)
 
@@ -33,12 +35,12 @@ Une confirmation est demandée avant l'envoi définitif des données.
 
 ## Valider ou rejeter une recrue
 
-Les inscriptions reçues apparaissent dans le filtre [!badge Recrues] de la page `Sapeurs`. Pour chaque
+Les inscriptions reçues apparaissent dans le filtre <Badge type="info" text="Recrues" /> de la page `Sapeurs`. Pour chaque
 recrue, le responsable du SIS peut :
 
-- [!badge Valider la recrue] : bascule la recrue en sapeur actif, à partir de la date d'incorporation
+- <kbd>Valider la recrue</kbd> : bascule la recrue en sapeur actif, à partir de la date d'incorporation
   choisie.
-- [!badge Rejeter la recrue] : supprime définitivement toutes les données saisies par la recrue.
+- <kbd>Rejeter la recrue</kbd> : supprime définitivement toutes les données saisies par la recrue.
 
 ## Bon à savoir
 

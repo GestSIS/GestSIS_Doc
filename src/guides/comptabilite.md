@@ -1,7 +1,10 @@
 ---
+label: Comptabilité
+icon: 💵
 order: 50
-icon: ":dollar:"
 ---
+
+# Comptabilité
 
 GestSIS n'est pas un logiciel comptable. Cependant, il permet de générer des justificatifs comptables, des fiches de salaire pour chaque sapeur ainsi qu'un fichier ISO20022 pour faciliter les versements bancaires.
 
@@ -9,9 +12,9 @@ Le système fonctionne en 2 étapes :
 1. Génération d'écritures à partir des activités (exercices, interventions, cours, travaux, frais annuels, etc.)
 2. Groupement d'écritures dans un **décompte** pour effectuer les paiements
 
-!!!
+::: info
 Une fois des écritures incluses dans un décompte, elles ne peuvent plus être modifiées.
-!!!
+:::
 
 ## Exercice comptable
 
@@ -85,11 +88,11 @@ Une liste de catégories (désignation + ordre d'affichage) utilisée pour class
 
 ### Types d'écriture : Indemnité, Solde, Frais forfaitaire, Frais effectif
 
-Pour un type d'indemnité (cours, intervention, fiche de travail — voir aussi le guide [Fiche de travail](fiche-travail.md)), il est possible d'ajouter **plusieurs lignes** (tarif, unité, compte comptable), chacune associée à l'un de ces 4 types. Chaque ligne génère sa propre écriture lors de l'imputation — on peut ainsi, pour un même cours par exemple, générer une ligne `Indemnité` de 120.-/jour **et** une ligne `Solde` de 200.- forfaitaire en même temps.
+Pour un type d'indemnité (cours, intervention, fiche de travail — voir aussi le guide [Fiche de travail](/guides/fiche-travail/)), il est possible d'ajouter **plusieurs lignes** (tarif, unité, compte comptable), chacune associée à l'un de ces 4 types. Chaque ligne génère sa propre écriture lors de l'imputation — on peut ainsi, pour un même cours par exemple, générer une ligne `Indemnité` de 120.-/jour **et** une ligne `Solde` de 200.- forfaitaire en même temps.
 
-!!!
+::: info
 Pour les exercices et séances, seuls les types **Solde** et **Indemnité** sont disponibles (pas de Frais).
-!!!
+:::
 
 Le type choisi n'est pas qu'une étiquette : il détermine le traitement fiscal et social de l'écriture lors de la génération des décomptes :
 
@@ -143,9 +146,9 @@ Pour chaque type, un montant est ensuite configuré par **fonction**. Lors de la
 
 Si le type est marqué **cumulable**, le sapeur reçoit le montant pour **chacune de ses fonctions actives** au cours de l'exercice, et non uniquement la plus élevée.
 
-!!!
+::: info
 Si l'unité est **Mois**, le montant est **proratisé** selon la durée réelle d'activité du sapeur dans chaque fonction au cours de l'exercice.
-!!!
+:::
 
 **Exemple :** un sapeur ayant occupé une fonction pendant 8 mois sur l'exercice recevra 8 × montant mensuel.
 
@@ -162,9 +165,9 @@ Un seul formulaire (pas de liste) permet de régler les taux et franchises utili
 
 Un compte et une catégorie comptable communs à toutes les amendes, puis une liste ordonnée de montants forfaitaires (ex. 1ère amende, 2ème amende, ...). Le rang de l'amende dans cette liste correspond au rang de l'amende du sapeur concerné durant l'exercice — il n'y a pas de motif ou de délai à configurer par palier.
 
-!!!
+::: info
 La création/clôture des **années comptables** elles-mêmes (exercices comptables) ne se trouve pas dans cet onglet mais dans `Configuration` > `Exercice Comptables`, un onglet séparé.
-!!!
+:::
 
 ## Permissions
 

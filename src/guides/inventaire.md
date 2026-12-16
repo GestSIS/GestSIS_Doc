@@ -1,8 +1,10 @@
 ---
+label: Inventaire
+icon: 📋
 order: 31
-icon: ":clipboard:"
-title: Inventaire
 ---
+
+# Inventaire
 
 Ce module fait partie de la gestion du matériel (voir le module `Matériel`) et permet de vérifier que le matériel rangé dans un emplacement (véhicule, hangar, compartiment) et ses sous-emplacements correspond au stock.
 
@@ -15,14 +17,14 @@ Un inventaire se déroule en deux temps :
 
 Accessible depuis l'onglet **Inventaires** du module `Matériel` :
 
-- **En cours** : les inventaires démarrés et pas encore validés, avec leur avancement (pièces vérifiées sur le total). [!badge Commencer] ou [!badge Reprendre] ouvre la saisie. Un inventaire en cours peut être supprimé : tout ce qui a été saisi est effacé et les emplacements peuvent être inventoriés à nouveau.
+- **En cours** : les inventaires démarrés et pas encore validés, avec leur avancement (pièces vérifiées sur le total). <kbd>Commencer</kbd> ou <kbd>Reprendre</kbd> ouvre la saisie. Un inventaire en cours peut être supprimé : tout ce qui a été saisi est effacé et les emplacements peuvent être inventoriés à nouveau.
 - **Écarts à traiter** : les inventaires validés dont il reste des écarts à traiter, avec le chemin complet de l'emplacement, le nom et la date de l'inventaire, et le nombre d'écarts restants. Un clic ouvre le traitement des écarts.
 - **État par emplacement** : l'arborescence des emplacements actifs avec la date du **dernier inventaire** qui les couvre, le leur ou celui d'un parent (« via … »). Un emplacement jamais inventorié est marqué **Jamais**, un emplacement dans un inventaire en cours **En cours**. Le bouton en bout de ligne démarre un inventaire sur cet emplacement.
-- **Historique** : les inventaires validés. Choisir un emplacement dans **État par emplacement** limite l'historique à cet emplacement : un inventaire d'un parent est marqué **Inclut**, celui d'un sous-emplacement **Partiel**. [!badge Tout l'historique] retire ce filtre.
+- **Historique** : les inventaires validés. Choisir un emplacement dans **État par emplacement** limite l'historique à cet emplacement : un inventaire d'un parent est marqué **Inclut**, celui d'un sous-emplacement **Partiel**. <kbd>Tout l'historique</kbd> retire ce filtre.
 
 ## Démarrer un inventaire
 
-[!badge Démarrer un inventaire] demande l'**emplacement**, une **désignation** (proposée à partir de l'emplacement) et la **date** du comptage.
+<kbd>Démarrer un inventaire</kbd> demande l'**emplacement**, une **désignation** (proposée à partir de l'emplacement) et la **date** du comptage.
 
 - L'inventaire porte sur l'emplacement et tous ses sous-emplacements actifs.
 - Le périmètre et la liste du matériel prévu sont **figés au démarrage** : l'inventaire se relit tel qu'il a été fait, même si les emplacements ou le stock changent ensuite.
@@ -31,7 +33,7 @@ Accessible depuis l'onglet **Inventaires** du module `Matériel` :
 
 ## Saisie
 
-La page d'un inventaire a deux onglets : **Saisie** (puis **Inventaire** une fois validé) et **Écarts**. La colonne de gauche liste les emplacements de l'inventaire avec leur avancement ; [!badge Tout afficher] présente tous les emplacements à la suite.
+La page d'un inventaire a deux onglets : **Saisie** (puis **Inventaire** une fois validé) et **Écarts**. La colonne de gauche liste les emplacements de l'inventaire avec leur avancement ; <kbd>Tout afficher</kbd> présente tous les emplacements à la suite.
 
 ### Pièces numérotées
 
@@ -41,7 +43,7 @@ Chaque pièce numérotée se marque **Présent**, **Manquant** ou **Défectueux*
 
 Le matériel non numéroté est compté par **lot** : un lot regroupe les pièces d'un même emplacement, de même type, même désignation, même compartiment, **même taille et même péremption**. Deux pansements qui ne périment pas à la même date sont donc comptés sur deux lignes, et la taille et la péremption de chaque lot sont affichées.
 
-- **Constaté** : la quantité trouvée, avec les boutons − / + ou [!badge = prévu]. Si elle est inférieure au prévu, les pièces manquantes sont les plus anciennes du lot ; au-delà, le surplus est noté comme trouvé en plus.
+- **Constaté** : la quantité trouvée, avec les boutons − / + ou <kbd>= prévu</kbd>. Si elle est inférieure au prévu, les pièces manquantes sont les plus anciennes du lot ; au-delà, le surplus est noté comme trouvé en plus.
 - **Dont défectueux** : combien des pièces prévues comptées sont défectueuses.
 
 ### Précision pour le responsable
@@ -50,7 +52,7 @@ Le bouton crayon d'une ligne permet d'ajouter une **précision** (« prêté au 
 
 ### Reste conforme
 
-[!badge Reste conforme] marque présentes toutes les pièces encore à vérifier de l'emplacement affiché.
+<kbd>Reste conforme</kbd> marque présentes toutes les pièces encore à vérifier de l'emplacement affiché.
 
 ### Matériel trouvé en plus
 
@@ -63,7 +65,7 @@ On peut relever ce qui se voit sur l'objet : compartiment (dans un emplacement c
 
 ### Valider
 
-[!badge Terminer et vérifier les écarts] affiche le résumé de la saisie (pièces vérifiées, manquantes, en plus, défectueuses) et permet d'ajouter une **remarque générale**. L'inventaire se valide une fois toutes les pièces vérifiées. Après validation, la saisie n'est plus modifiable et les écarts sont transmis au responsable matériel, sans décision à prendre par le sapeur.
+<kbd>Terminer et vérifier les écarts</kbd> affiche le résumé de la saisie (pièces vérifiées, manquantes, en plus, défectueuses) et permet d'ajouter une **remarque générale**. L'inventaire se valide une fois toutes les pièces vérifiées. Après validation, la saisie n'est plus modifiable et les écarts sont transmis au responsable matériel, sans décision à prendre par le sapeur.
 
 ## Traitement des écarts
 
@@ -99,9 +101,9 @@ Un écart sans action à faire se **clôt** simplement :
 
 Ajouter ou créer des articles ouvre leur fiche, pré-remplie avec ce que le sapeur a relevé (compartiment, taille, péremption, étiquette) : il reste à compléter l'achat, le numéro des pièces numérotées et, pour un nouveau type, à le choisir ou à le créer. Les articles sont rangés dans l'emplacement où ils ont été trouvés, sauf si un autre emplacement est choisi.
 
-Une pièce retirée du stock est supprimée à la date du jour, avec l'inventaire en remarque : elle reste consultable dans l'historique et peut être restaurée (voir [Matériel](materiel.md)).
+Une pièce retirée du stock est supprimée à la date du jour, avec l'inventaire en remarque : elle reste consultable dans l'historique et peut être restaurée (voir [Matériel](/guides/materiel/)).
 
-Les décisions sont **définitives**. Chacune est appliquée sur le stock du moment : si le stock a changé depuis l'affichage, la proposition est mise à jour avant d'être appliquée. [!badge Appliquer tous les choix affichés] applique d'un coup les choix de la liste ; les écarts qui demandent une fiche d'article s'appliquent un par un. Les filtres **À traiter**, **Traités** et **Tous** comptent les pièces concernées.
+Les décisions sont **définitives**. Chacune est appliquée sur le stock du moment : si le stock a changé depuis l'affichage, la proposition est mise à jour avant d'être appliquée. <kbd>Appliquer tous les choix affichés</kbd> applique d'un coup les choix de la liste ; les écarts qui demandent une fiche d'article s'appliquent un par un. Les filtres **À traiter**, **Traités** et **Tous** comptent les pièces concernées.
 
 ## Permissions
 

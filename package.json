@@ -1,16 +1,17 @@
 {
-  "name": "GestSIS_Doc",
-  "version": "1.0.0",
-  "description": "Documentation pour GestSIS",
-  "main": "index.js",
-  "license": "MIT",
-  "dependencies": {
-    "retypeapp": "^4.6.0"
-  },
+  "name": "gestsis-doc",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "docs:dev": "retype start"
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
   },
-  "packageManager": "pnpm@12.21.0",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "packageManager": "pnpm@12.29.0",
   "devEngines": {
     "runtime": {
       "name": "node",

@@ -1,7 +1,10 @@
 ---
+label: Fiche de travail
+icon: 💼
 order: 70
-icon: ":briefcase:"
 ---
+
+# Fiche de travail
 
 L'idée de ce module est de simplifier la saisie des travaux effectué hors exercices et séances planifiées.
 Un exemple sont les travaux de maintenance ou les roulages de véhicules.
@@ -38,7 +41,7 @@ Dans la liste des fiches de travail et dans `Mes infos`, la colonne **Lié à** 
 Les différents travaux types disponibles sont à saisir et paramétrer dans `Configuration`. Pour chaque type, on définit :
 
 - une désignation et une unité (ex. heure, forfait) ;
-- une ou plusieurs lignes tarif + compte comptable, chacune associée à un type d'écriture (**Solde**, **Indemnité**, **Frais forfaitaire** ou **Frais effectif**) — voir le guide [Comptabilité](comptabilite.md) pour le détail de ce que chaque type implique (imposition, cotisations) ;
+- une ou plusieurs lignes tarif + compte comptable, chacune associée à un type d'écriture (**Solde**, **Indemnité**, **Frais forfaitaire** ou **Frais effectif**) — voir le guide [Comptabilité](/guides/comptabilite/) pour le détail de ce que chaque type implique (imposition, cotisations) ;
 - une catégorie comptable ;
 - le lien avec un événement : le type peut être liable à une intervention et/ou à un exercice, et ce lien peut être rendu obligatoire. Un type à lien obligatoire se saisit uniquement depuis l'événement ;
 - un statut **Actif** permettant de désactiver un type sans le supprimer (il n'apparaît plus au choix lors de la saisie, mais reste visible sur les fiches déjà créées).

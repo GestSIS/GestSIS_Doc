@@ -1,7 +1,10 @@
 ---
+label: SMS
+icon: 📲
 order: 99
-icon: ":calling:"
 ---
+
+# SMS
 
 Il est possible à travers plusieurs modules de GestSIS d'envoyer des SMS. La page `SMS` du menu principal donne accès à l'historique des SMS envoyés, par exercice comptable.
 
@@ -9,16 +12,16 @@ Il est possible à travers plusieurs modules de GestSIS d'envoyer des SMS. La pa
 
 Un SMS dont l'envoi est différé peut être annulé depuis la liste des SMS, tant que sa date d'envoi n'est pas dépassée. L'annulation s'applique à tous ses destinataires.
 
-Les SMS planifiés d'un exercice sont aussi annulés pour les personnes qui en sont retirées, voir le guide [Exercices & séances](exercice-seances.md).
+Les SMS planifiés d'un exercice sont aussi annulés pour les personnes qui en sont retirées, voir le guide [Exercices & séances](/guides/exercice-seances/).
 
 ## Configuration
 
 GestSIS utilise en arrière plan le service ASPSMS. Pour l'utiliser, il est nécessaire de charger des crédits, qui seront débités à chaque envoi.
 
-!!!
+::: info
 Pour recharger des crédits, vous pouvez vous connecter avec votre compte ASPSMS ici :
 - https://www.aspsms.com/en/login/
-!!!
+:::
 
 Votre compte ASPSMS est configurable dans configuration et vous pourrez également y consulter votre solde.
 

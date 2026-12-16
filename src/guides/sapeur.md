@@ -1,20 +1,23 @@
 ---
+label: Sapeur
+icon: 🧑‍🚒
 order: 95
-icon: ":firefighter:"
 ---
+
+# Sapeur
 
 Ce module permet la gestion de l'ensembles des sapeurs et civiles qui collaborent avec le SIS.
 
-Il existe actuellement trois types de personnes, les [!badge sapeurs], les [!badge civils] et les
-[!badge recrues] (candidats en attente de validation, voir [Recrutement](./recrutement.md)).
+Il existe actuellement trois types de personnes, les <Badge type="info" text="sapeurs" />, les <Badge type="info" text="civils" /> et les
+<Badge type="info" text="recrues" /> (candidats en attente de validation, voir [Recrutement](/guides/recrutement/)).
 
 Une même personne peut être à la fois sapeur et civil, en même temps ou l'un après l'autre : par exemple un ancien sapeur qui reste civil après sa fin de service. Elle apparaît alors dans la liste des sapeurs inactifs et dans celle des civils actifs, et garde tout son historique de sapeur (cours, promotions, interventions).
 
-Les sapeurs et civils actifs peuvent créer un compte GestSIS avec l'adresse email de leur fiche (voir [Utilisateurs](./utilisateur.md)). Les recrues ne le peuvent pas tant qu'elles ne sont pas validées.
+Les sapeurs et civils actifs peuvent créer un compte GestSIS avec l'adresse email de leur fiche (voir [Utilisateurs](/guides/utilisateur/)). Les recrues ne le peuvent pas tant qu'elles ne sont pas validées.
 
-!!! Informations
-La [!badge fonction principale], le [!badge grade actuel] et le statut [!badge actif] sont mis à jour automatiquement afin de reflèter les fonctions, promotions et mutations saisies. Ils ne peuvent ainsi pas être modifié directement.
-!!!
+::: info Informations
+La <Badge type="info" text="fonction principale" />, le <Badge type="info" text="grade actuel" /> et le statut <Badge type="info" text="actif" /> sont mis à jour automatiquement afin de reflèter les fonctions, promotions et mutations saisies. Ils ne peuvent ainsi pas être modifié directement.
+:::
 
 ## Téléphones
 
@@ -22,12 +25,12 @@ Seuls les numéros de téléphone avec la case `RTA` cochée sont utilisés dans
 
 ## Mutations
 
-Les mutations permettent de gérer les déménagements ainsi que les départs du SIS. Chaque mutation est de nature [!badge Sapeur] ou [!badge Civil] : ce sont elles qui déterminent si la personne est sapeur, civil ou les deux, et si elle est active.
-Lors du clic sur le bouton [!badge Fin de service], il est possible de supprimer les exercices restants du sapeurs, de le retirer de ses groupes ainsi que de mettre fin à ses fonctions (toutes sont proposées par défaut). Dans tous les cas, un sapeur qui devient inactif est retiré automatiquement de ses groupes d'alarme RTA (groupes avec un numéro) ; la mise à jour du RTA reste à transmettre depuis l'interface RTA.
+Les mutations permettent de gérer les déménagements ainsi que les départs du SIS. Chaque mutation est de nature <Badge type="info" text="Sapeur" /> ou <Badge type="info" text="Civil" /> : ce sont elles qui déterminent si la personne est sapeur, civil ou les deux, et si elle est active.
+Lors du clic sur le bouton <kbd>Fin de service</kbd>, il est possible de supprimer les exercices restants du sapeurs, de le retirer de ses groupes ainsi que de mettre fin à ses fonctions (toutes sont proposées par défaut). Dans tous les cas, un sapeur qui devient inactif est retiré automatiquement de ses groupes d'alarme RTA (groupes avec un numéro) ; la mise à jour du RTA reste à transmettre depuis l'interface RTA.
 
-Le bouton [!badge Incorporation civile] ouvre une période civile, par exemple pour un sapeur qui reste civil après sa fin de service. Elle est indépendante des mutations sapeur : une personne peut être sapeur et civil en même temps. Un civil créé depuis le bouton `Ajouter` reçoit directement une incorporation civile à la date saisie, et la période civile se termine en lui saisissant une date de fin.
+Le bouton <kbd>Incorporation civile</kbd> ouvre une période civile, par exemple pour un sapeur qui reste civil après sa fin de service. Elle est indépendante des mutations sapeur : une personne peut être sapeur et civil en même temps. Un civil créé depuis le bouton `Ajouter` reçoit directement une incorporation civile à la date saisie, et la période civile se termine en lui saisissant une date de fin.
 
-Lorsqu'un sapeur n'a qu'une seule mutation, le bouton [!badge Repasser en recrue] annule sa validation : sa mutation est supprimée et il repasse en recrue (voir [Recrutement](./recrutement.md)). Cela n'est possible que tant qu'il n'apparaît dans aucun exercice, aucune intervention, aucune écriture et aucun travail.
+Lorsqu'un sapeur n'a qu'une seule mutation, le bouton <kbd>Repasser en recrue</kbd> annule sa validation : sa mutation est supprimée et il repasse en recrue (voir [Recrutement](/guides/recrutement/)). Cela n'est possible que tant qu'il n'apparaît dans aucun exercice, aucune intervention, aucune écriture et aucun travail.
 
 ## Fonctions, Promotion et Permis
 
@@ -35,9 +38,9 @@ Les onglets `Fonctions` et `Promotion` retracent l'historique des fonctions et g
 
 L'onglet `Permis` liste les permis de conduire du sapeur.
 
-L'onglet `Materiel` affiche le matériel actuellement attribué ; la case **Afficher les articles rendus** y ajoute l'historique des attributions passées (voir le guide [Matériel](materiel.md)).
+L'onglet `Materiel` affiche le matériel actuellement attribué ; la case **Afficher les articles rendus** y ajoute l'historique des attributions passées (voir le guide [Matériel](/guides/materiel/)).
 
-Les autres onglets de la fiche sapeur (`Organisation`, `Banque`, `Exercice`, `Intervention`) reprennent simplement, pour ce sapeur, les données déjà décrites dans les guides [Organisation](organisation.md), [Comptabilité](comptabilite.md), [Exercices & séances](exercice-seances.md) et [Intervention](intervention.md).
+Les autres onglets de la fiche sapeur (`Organisation`, `Banque`, `Exercice`, `Intervention`) reprennent simplement, pour ce sapeur, les données déjà décrites dans les guides [Organisation](/guides/organisation/), [Comptabilité](/guides/comptabilite/), [Exercices & séances](/guides/exercice-seances/) et [Intervention](/guides/intervention/).
 
 ## Cours
 
@@ -68,4 +71,4 @@ Sous configurations vous avez la possibilité de configurer les données suivant
 
 ### Cours
 
-Les cours permettent de configurer la période durant laquelle ils ont été enseigné ainsi que le [!badge grade] et la [!badge fonction] auxquelles ils donnent accès.
+Les cours permettent de configurer la période durant laquelle ils ont été enseigné ainsi que le <Badge type="info" text="grade" /> et la <Badge type="info" text="fonction" /> auxquelles ils donnent accès.

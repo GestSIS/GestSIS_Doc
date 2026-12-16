@@ -1,7 +1,10 @@
 ---
-order: 99
-icon: list-unordered
+label: Effectif
+icon: 👥
+order: 100
 ---
+
+# Effectif
 
 Le module effectif permet d'avoir à travers une vue simple un résumé de l'effectif actuel avec les fonctions, grades, groupes et informations personnelles.
 

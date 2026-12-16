@@ -1,7 +1,10 @@
 ---
-order: 100
-icon: mention
+label: Mes infos
+icon: 👤
+order: 101
 ---
+
+# Mes infos
 
 Ce module est disponible à chaque sapeur dès sa création de compte sans configuration.
 
@@ -11,35 +14,35 @@ Quelques fonctionnalités intéressantes sont disponibles.
 
 ## Mes exercices
 
-!!! S'excuser
+::: info S'excuser
 Si votre SIS l'a configuré, il vous est possible de vous excuser directement à travers GestSIS !
 
-Sélectionnez l'exercice concerné et pressez sur le bouton [!button size="s" text="S'excuser"]
-!!!
+Sélectionnez l'exercice concerné et pressez sur le bouton <kbd>S'excuser</kbd>
+:::
 
-!!! Fichier ICS
+::: info Fichier ICS
 Vous pouvez télécharger un fichier ICS contenant l'ensemble de vos exercices afin de l'ajouter à votre agenda.
 
-Pour un agenda qui se mets à jour automatiquement plutôt qu'un fichier à re-télécharger, voir la page [Agenda (abonnement ICS)](./agenda-ics.md).
-!!!
+Pour un agenda qui se mets à jour automatiquement plutôt qu'un fichier à re-télécharger, voir la page [Agenda (abonnement ICS)](/guides/agenda-ics/).
+:::
 
 ## Mes décomptes
 
-!!! Télécharger son décompte
+::: info Télécharger son décompte
 Vous pouvez cliquer sur le bouton logo `pdf` en bout ligne afin de télécharger un décompte détaillé de vos revenus.
-!!!
+:::
 
-!!! Attestation de salaire
-Votre attestation de salaire est également disponible à l'aide du bouton [!button text="Certificat de salaire" size="s"]
-!!!
+::: info Attestation de salaire
+Votre attestation de salaire est également disponible à l'aide du bouton <kbd>Certificat de salaire</kbd>
+:::
 
 ## Mes absences
 
-!!! Annoncer une absences
-Vous pouvez cliquer sur le bouton [!button text="Saisir une absence" size="s"] pour communiquer une absence, tels que des vacances, un service militaire, ...
+::: info Annoncer une absences
+Vous pouvez cliquer sur le bouton <kbd>Saisir une absence</kbd> pour communiquer une absence, tels que des vacances, un service militaire, ...
 
-:warning: Ceci ne vous excuse pas aux exercices, vous devrez également vous excuser à chaque exercice durant cette période ! :warning:
-!!!
+⚠️ Ceci ne vous excuse pas aux exercices, vous devrez également vous excuser à chaque exercice durant cette période ! ⚠️
+:::
 
 ## Autres onglets
 

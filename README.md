@@ -3,7 +3,7 @@
 Documentation officielle de **GestSIS** - Plateforme de gestion des Services d'Incendie et de Secours
 
 [![Deploy](https://github.com/GestSIS/GestSIS_Doc/actions/workflows/main.yml/badge.svg)](https://github.com/GestSIS/GestSIS_Doc/actions/workflows/main.yml)
-[![Retype](https://img.shields.io/badge/Retype-4.6-00D4AA)](https://retype.com/)
+[![VitePress](https://img.shields.io/badge/VitePress-1.6-646CFF)](https://vitepress.dev)
 
 > 🌐 **[Accéder à la documentation](https://doc.gestsis.ch)** | **[GestSIS App](https://gestsis.ch)**
 
@@ -39,7 +39,7 @@ cd GestSIS_Doc
 pnpm install
 
 # Lancer le serveur de développement
-pnpm docs:dev
+pnpm dev --port 8081
 ```
 
 La documentation sera accessible sur **http://localhost:8081**
@@ -49,6 +49,7 @@ La documentation sera accessible sur **http://localhost:8081**
 ### Structure du projet
 
 ```
+.vitepress/               # Configuration, menu et styles
 src/
 ├── index.md              # Page d'accueil
 ├── apis/                 # Documentation API
@@ -66,24 +67,38 @@ src/
 
 ```bash
 # Démarrer le serveur local
-pnpm docs:dev
+pnpm dev --port 8081
 
-# Build de production (via GitHub Actions)
-# Déploiement automatique sur doc.gestsis.ch
+# Build de production dans .vitepress/dist (signale les liens morts)
+pnpm build
+
+# Prévisualiser le build
+pnpm preview
 ```
 
 ### Ajouter une nouvelle page
 
 1. Créer un fichier `.md` dans le dossier approprié (`guides/`, `apis/`, etc.)
-2. Ajouter le front matter YAML :
+2. Ajouter l'en-tête, à partir duquel le menu est construit (`order` le plus élevé en premier) :
    ```yaml
    ---
-   label: Titre de la page
-   icon: ":emoji:"
+   label: Titre dans le menu
+   icon: 📋
+   order: 50
    ---
    ```
-3. Rédiger le contenu en Markdown
-4. Commiter et pusher sur `main` pour déployer
+3. Rédiger le contenu en Markdown, en commençant par un titre `# Titre de la page`
+4. Redémarrer le serveur de développement si l'en-tête a changé : le menu n'est lu qu'au démarrage
+5. Commiter et pusher sur `main` pour déployer
+
+Chaque dossier forme un groupe du menu. Son `index.md` ne contient que l'en-tête (`label`, `order`) et ne génère pas de page.
+
+### Conventions de rédaction
+
+- **Liens entre pages** : absolus et terminés par `/`, par exemple `[Sapeur](/guides/sapeur/)`. Les ancres s'écrivent sans accent : `/guides/comptabilite/#creation-de-decomptes`.
+- **Boutons de l'application** : `<kbd>Ajouter</kbd>`
+- **Statuts** : `<Badge type="info|tip|warning|danger" text="Actif" />`
+- **Encadrés** : `::: info`, `::: warning` ou `::: danger`, suivi d'un titre facultatif et fermé par `:::`
 
 ## 🔄 Déploiement
 

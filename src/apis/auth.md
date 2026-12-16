@@ -1,6 +1,7 @@
 ---
+label: Authentification
+icon: 🔒
 order: 1
-icon: ":lock:"
 ---
 
 # Authentification
@@ -11,7 +12,7 @@ Cette page explique comment obtenir un access token pour appeler les API GestSIS
 
 Chaque requête vers les API GestSIS est authentifiée par un **access token** : un JWT signé (RS256) valable 60 minutes, envoyé dans le header `Authorization`. Il existe deux façons d'en obtenir un :
 
-| | [Jeton d'API](#1-jeton-dapi) | [Login utilisateur](#2-login-utilisateur) |
+| | [Jeton d'API](#_1-jeton-d-api) | [Login utilisateur](#_2-login-utilisateur) |
 | --- | --- | --- |
 | Pour | Script, tâche planifiée, service tiers | Application dans laquelle un utilisateur se connecte avec son compte GestSIS |
 | Identifiants | Un jeton créé une fois dans GestSIS | Email, mot de passe, et double authentification si le compte l'a activée |
@@ -146,7 +147,7 @@ La réponse (200) prend l'une de ces trois formes : regardez quels champs sont p
 
 `twoFactorNudge` vaut `null`, ou `{ "enforcedAt": "...", "daysRemaining": 31 }` si la double authentification va devenir obligatoire pour ce compte : vous pouvez inviter l'utilisateur à l'activer dans GestSIS.
 
-**Double authentification requise** : passez à l'[étape 2](#étape-2--double-authentification) avec le `preAuthToken` (valable 5 minutes).
+**Double authentification requise** : passez à l'[étape 2](#etape-2-double-authentification) avec le `preAuthToken` (valable 5 minutes).
 
 ```json
 {
@@ -280,7 +281,7 @@ async function fetchWithAuth(url, options = {}) {
 
 ## Utiliser l'access token
 
-Envoyez l'access token dans le header `Authorization` de chaque requête vers les API GestSIS, avec le header `Sis-Key` du SIS concerné (voir [API GestSIS](api.md#header-sis-key)) :
+Envoyez l'access token dans le header `Authorization` de chaque requête vers les API GestSIS, avec le header `Sis-Key` du SIS concerné (voir [API GestSIS](/apis/api/#header-sis-key)) :
 
 ```
 Authorization: Bearer {accessToken}

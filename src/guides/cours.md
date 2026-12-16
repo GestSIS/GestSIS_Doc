@@ -1,7 +1,10 @@
 ---
+label: Cours
+icon: 🎓
 order: 60
-icon: ":mortar_board:"
 ---
+
+# Cours
 
 Le module `Cours` permet de visualiser la liste des cours suivis durant l'année comptable en cours, avec des filtres par cours, sapeur et localité.
 
@@ -13,6 +16,6 @@ Il est possible d'associer un changement de grade et/ou de fonction à ce cours,
 
 Pour ajouter, modifier ou supprimer un cours pour un seul sapeur, rendez-vous directement sur sa fiche.
 
-!!!
-L'ajout, la modification et la suppression d'un cours utilisent la permission `Sapeur modification` — il n'existe pas de permission dédiée au module cours pour cette action (voir le guide [Utilisateur](utilisateur.md)).
-!!!
+::: info
+L'ajout, la modification et la suppression d'un cours utilisent la permission `Sapeur modification` — il n'existe pas de permission dédiée au module cours pour cette action (voir le guide [Utilisateur](/guides/utilisateur/)).
+:::

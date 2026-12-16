@@ -1,7 +1,10 @@
 ---
+label: Absence
+icon: 🏖️
 order: 45
-icon: ":beach_with_umbrella:"
 ---
+
+# Absence
 
 Ce module permet d'assurer le suivi des absences durant l'année.
 

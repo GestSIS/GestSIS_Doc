@@ -1,7 +1,10 @@
 ---
+label: Utilisateurs
+icon: 🪪
 order: 10
-icon: people
 ---
+
+# Utilisateurs
 
 Ce module permet de gérer les accès des différents personnes à GestSIS.
 
@@ -11,13 +14,13 @@ Ainsi si les permissions d'un rôle sont modifiés, les permissions de l'ensembl
 
 ## Création des comptes
 
-Chaque compte est relié à une fiche sapeur ou civil : seules les personnes actives dans le [module sapeur](sapeur.md) peuvent créer un compte, avec l'adresse email de leur fiche. Si cette adresse est corrigée après coup, le compte existant est relié automatiquement à la fiche.
+Chaque compte est relié à une fiche sapeur ou civil : seules les personnes actives dans le [module sapeur](/guides/sapeur/) peuvent créer un compte, avec l'adresse email de leur fiche. Si cette adresse est corrigée après coup, le compte existant est relié automatiquement à la fiche.
 
 ## Comptes spéciaux
 
 Les comptes spéciaux sont destinés aux utilisateurs n'étant pas pompiers mais ayant besoin d'avoir accès à certaines informations (caissier, secrétariat…).
 
-Pour leur donner accès, enregistrez-les comme [!badge civils] dans le [module sapeur](sapeur.md), avec leur adresse email. Ils peuvent ensuite créer leur compte eux-mêmes avec cette adresse, comme un sapeur, puis vous leur attribuez les rôles nécessaires.
+Pour leur donner accès, enregistrez-les comme <Badge type="info" text="civils" /> dans le [module sapeur](/guides/sapeur/), avec leur adresse email. Ils peuvent ensuite créer leur compte eux-mêmes avec cette adresse, comme un sapeur, puis vous leur attribuez les rôles nécessaires.
 
 ## Sapeurs sans comptes
 

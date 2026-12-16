@@ -1,7 +1,10 @@
 ---
+label: Intervention
+icon: 🔥
 order: 80
-icon: ":fire:"
 ---
+
+# Intervention
 
 Le module `Intervention` a comme but principal la rédaction des rapports d'intervention.
 
@@ -18,18 +21,18 @@ Une intervention validée mais pas encore imputée peut être repassée en saisi
 Il est possible de générer les rapports d'intervention au format pdf depuis la page `interventions` et de choisir le contenu de celui-ci.
 Voici les différentes options disponibles :
 
-- [ ] Informations générales
-- [ ] Description de l'intervention
-- [ ] Groupes alarmés
-- [ ] Détails des présences des sapeurs _(ou, alternativement, un résumé simplifié des présences)_
-- [ ] Véhicules mobilisé
-- [ ] Matériel utilisé
-- [ ] Sapeurs non-présent
-- [ ] Indication du traitement du rapport
-- [ ] Missions de l'intervention
-- [ ] Appels durant l'intervention
-- [ ] Jalons de l'intervention
-- [ ] Informations financières (montant) _Si imputé_
+- Informations générales
+- Description de l'intervention
+- Groupes alarmés
+- Détails des présences des sapeurs _(ou, alternativement, un résumé simplifié des présences)_
+- Véhicules mobilisé
+- Matériel utilisé
+- Sapeurs non-présent
+- Indication du traitement du rapport
+- Missions de l'intervention
+- Appels durant l'intervention
+- Jalons de l'intervention
+- Informations financières (montant) _Si imputé_
 
 ## Saisie des présences et phases d'intervention
 
@@ -38,7 +41,7 @@ La notion de phase a pour objet de différencier les heures d'intervention des h
 
 Finalement, lors de l'ajout d'une présence, il est également possible de préciser qu'une présence correspond à du piquet.
 
-Sous les présences, la carte **Travaux liés à l'intervention** regroupe les fiches de travail rattachées à l'intervention (rédition du matériel, administratif…). Elles doivent toutes avoir été examinées avant de valider l'intervention, et sont imputées avec elle, voir le guide [Fiche de travail](fiche-travail.md).
+Sous les présences, la carte **Travaux liés à l'intervention** regroupe les fiches de travail rattachées à l'intervention (rédition du matériel, administratif…). Elles doivent toutes avoir été examinées avant de valider l'intervention, et sont imputées avec elle, voir le guide [Fiche de travail](/guides/fiche-travail/).
 
 ## Véhicules engagés
 
@@ -61,7 +64,7 @@ Le matériel engagé se saisit dans l'onglet **Matériels et véhicules**, ou de
 Voici l'ensemble des paramètres disponible dans la configuration
 
 - Véhicules : la colonne **Disponible en intervention** indique si le véhicule peut être engagé. Un véhicule non disponible, ou supprimé (bouton **Supprimer**), n'est plus proposé dans les interventions ; les interventions passées le conservent.
-- Matériel : liste des types de matériel disponibles en intervention. Un nouveau type peut être ajouté depuis cette liste ; pour un type existant, cocher **Disponible en intervention** dans la configuration du module [Matériel](materiel.md)
+- Matériel : liste des types de matériel disponibles en intervention. Un nouveau type peut être ajouté depuis cette liste ; pour un type existant, cocher **Disponible en intervention** dans la configuration du module [Matériel](/guides/materiel/)
 - Missions
 - Téléphones
 - Traitement (statut)

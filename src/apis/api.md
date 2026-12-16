@@ -1,6 +1,7 @@
 ---
+label: API GestSIS
+icon: 🔥
 order: 2
-icon: ":fire:"
 ---
 
 # API GestSIS
@@ -14,9 +15,9 @@ Documentation utiliser les API d'authentification et de données de GestSIS.
 - [Introduction](#introduction)
 - [Architecture](#architecture)
 - [Authentification](#authentification)
-- [API de données (GestSIS_API)](#api-de-données-gestsis_api)
+- [API de données (GestSIS_API)](#api-de-donnees-gestsis-api)
   - [Header Sis-Key](#header-sis-key)
-  - [Exemple : Alarmes](#exemple--alarmes)
+  - [Exemple : Alarmes](#exemple-alarmes)
   - [Autres endpoints](#autres-endpoints-disponibles)
 - [Utilisation des tokens](#utilisation-des-tokens)
 - [Bonnes pratiques](#bonnes-pratiques)
@@ -65,7 +66,7 @@ L'architecture multi-tenant permet de gérer plusieurs SIS (Services d'Incendie 
 
 ## Authentification
 
-Pour toutes les informations sur l'authentification (connexion, gestion des tokens, etc.), consultez la [documentation d'authentification](auth.md).
+Pour toutes les informations sur l'authentification (connexion, gestion des tokens, etc.), consultez la [documentation d'authentification](/apis/auth/).
 
 Chaque requête vers GestSIS_API est authentifiée par un access token JWT (valable 60 minutes), obtenu auprès de GestSIS_Auth avec un jeton d'API (pour un script ou un service) ou par le login d'un utilisateur.
 
