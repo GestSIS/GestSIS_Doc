@@ -19,13 +19,13 @@ Les trois premières étapes se font depuis l'intervention, le suivi depuis la f
 
 ## Décision de facturer
 
-Le statut de facturation est affiché en haut à droite de l'intervention, à côté du statut du rapport. Un clic dessus permet de choisir **A facturer** ou **Non facturée**. Tant que rien n'est choisi, il indique **A choisir**.
+Le statut de facturation est affiché en haut à droite de l'intervention, à côté du statut du rapport. Un clic dessus permet de choisir **A facturer** ou **Non facturée**. Tant que rien n'est choisi, il indique **A choisir**. Il peut aussi être choisi dans l'onglet **Facturation** de l'intervention, tant que la facture n'est pas en préparation.
 
-La décision peut être prise avant la validation du rapport, et changée jusqu'à l'émission de la facture.
+La décision peut être prise avant la validation du rapport. Jusqu'à l'émission de la facture, elle peut être changée ou remise à **A choisir** ; une préparation déjà commencée est conservée.
 
 ## Préparation de la facture
 
-La préparation se fait dans l'onglet **Facturation** de l'intervention, avec le bouton **Préparer la facture**. Chaque changement est enregistré directement : il est possible de s'interrompre et de reprendre plus tard.
+La préparation se fait dans l'onglet **Facturation** de l'intervention, avec le bouton **Préparer la facture**. Si rien n'a encore été décidé, ce bouton passe aussi l'intervention au statut **A facturer**. Chaque changement est enregistré directement : il est possible de s'interrompre et de reprendre plus tard.
 
 ### Informations de la facture
 
