@@ -36,6 +36,7 @@ Pour commencer, cliquez sur le module qui vous intéresse dans la liste suivante
 - [Cours](/guides/cours/)
 - [Organisation](/guides/organisation/)
 - [Comptabilité](/guides/comptabilite/)
+- [Facturation](/guides/facturation/)
 - [Publipostage](/guides/publipostage/)
 - [Statistiques](/guides/statistique/)
 - [Matériel](/guides/materiel/)

@@ -73,6 +73,9 @@ Voici la liste de toutes les permissions disponibles :
 - **Comptabilité lecture** -> Visualisation de la comptabilité
 - **Comptabilité modification** -> Saisie et générations pour le module comptabilité
 - **Config pour comptabilite** -> Configuration pour le module comptabilité
+- **Facturation lecture** -> Visualisation des factures et des interventions à facturer
+- **Facturation modification** -> Préparation, émission et suivi des factures
+- **Config pour facturation** -> Configuration des paramètres et des tarifs du module facturation
 - **Contrôle médical** -> Saisie et modification des différents contrôles médicaux
 - **Config pour contrôle medical** -> Configuration pour le module contrôles médicaux
 - **Utilisateur** -> Pour la gestion des utilisateurs et de leurs rôles

@@ -56,6 +56,10 @@ Permet la saisie manuelle d'écritures ponctuelles non rattachées à un module 
 
 Génère automatiquement les écritures d'amende pour les absences non excusées, sur la base de la configuration des amendes. Le détail par sapeur et par exercice est consultable dans cet onglet.
 
+## Factures aux tiers
+
+Les factures des interventions se préparent et se suivent dans le module [Facturation](/guides/facturation/). Leur comptabilisation demande la permission de modification de la comptabilité et ne génère pas d'écriture.
+
 ## Création de décomptes
 
 Un décompte regroupe un ensemble d'écritures pour effectuer un paiement. Il peut être créé globalement ou par sapeur.

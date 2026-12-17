@@ -12,7 +12,7 @@ L'interface principale du module permet la visualisation de l'ensemble des inter
 
 ## Validation
 
-Le principe des 4 yeux est appliqué ainsi, une fois une intervention saisie, une validation est nécessaire afin de pouvoir la facturer dans le module `Comptabilité`.
+Le principe des 4 yeux est appliqué ainsi, une fois une intervention saisie, une validation est nécessaire afin de pouvoir l'imputer dans le module [Comptabilité](/guides/comptabilite/) et émettre sa facture dans le module [Facturation](/guides/facturation/).
 Le bouton permettant de valider un événement se trouve en fin de ligne.
 Une intervention validée mais pas encore imputée peut être repassée en saisie avec **Annuler la validation**, en haut de la page de l'intervention, par une personne disposant de la validation des interventions. Ses fiches de travail liées gardent leur statut.
 
@@ -59,6 +59,12 @@ Le matériel engagé se saisit dans l'onglet **Matériels et véhicules**, ou de
 - la **quantité** : le nombre d'éléments utilisés ;
 - les **heures d'utilisation**, pour les types qui les demandent (par exemple une motopompe) : le total pour tous les éléments. Cette valeur est facultative.
 
+## Facturation
+
+Le statut de facturation, en haut à droite de l'intervention, indique si elle est facturée à un tiers. Il se choisit avec la validation des interventions ou la modification de la facturation.
+
+La facture se prépare ensuite dans l'onglet **Facturation**, à partir des présences, des véhicules, du matériel et des travaux saisis. Une fois la facture émise, l'intervention ne peut plus être modifiée. Voir le guide [Facturation](/guides/facturation/).
+
 ## Configuration
 
 Voici l'ensemble des paramètres disponible dans la configuration
@@ -77,5 +83,5 @@ Voici les 4 permissions existantes :
 
 - Lecture : Visualisation de l'ensemble des interventions sans possibilité de modification
 - Modification : Permet la création/modification des interventions
-- Validation : Permet de valider une intervention
+- Validation : Permet de valider une intervention et de choisir si elle est facturée
 - Configuration : Pour configurer les options du module intervention
